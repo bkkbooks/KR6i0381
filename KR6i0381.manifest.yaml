@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR6i0381/v1
+canonical_location: https://kanripo.org/bkk/KR6i0381/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 最無比經
+  identifiers:
+    alt_id:
+    - T16n0691
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0691.xml
+    old_id: T16n0691
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 聖
+  label: 聖
+  source_xml_id: wit5
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0381_000.yaml, hash: 'sha256:cade2eca7370b9ac170b922ac9e306ff0dd16d87fe5ef89d4115526731651af4'}
+  - {seq: 1, filename: KR6i0381_001.yaml, hash: 'sha256:b140c8151ccdcf3ea4ef72d5f84d94356ea8cd263982a1274d15c3364ae581c3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0381_001.markers.yaml, hash: 'sha256:b96279ff2c728284202104259f736a4cbd065d7c2a86a2e0fb77cfb4f339d264'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0381_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3722
+  label: 最無比經
+  type: juan
+  level: 1
+hash: sha256:52b430eee5c8207421ac4a982d16800d3099aba7d1405110c00c60eda4368de7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
