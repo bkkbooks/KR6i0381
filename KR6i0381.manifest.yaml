@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0381/v1
 canonical_location: https://kanripo.org/bkk/KR6i0381/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 最無比經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0381_000.yaml, hash: 'sha256:cade2eca7370b9ac170b922ac9e306ff0dd16d87fe5ef89d4115526731651af4'}
-  - {seq: 1, filename: KR6i0381_001.yaml, hash: 'sha256:cde609e1e8dc0874ebb8d84359f88ec4c1448506456f180be3e91e8d78e86e21'}
+  - {seq: 1, filename: KR6i0381_001.yaml, hash: 'sha256:ba7cf8e491a3760b3e8a301990579abdd804e3af75730f0b9c499c59160b5110'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0381_000.markers.yaml, hash: 'sha256:80efa6f64b922d92d660d1e399c8e5cf2c961c591181fa9d833c5460470634f5'}
-  - {seq: 1, role: markers, filename: assets/KR6i0381_001.markers.yaml, hash: 'sha256:0459673ad03b948b233b0094941b3bb84bbb8c6a143c5430385448264572d56d'}
+  - {seq: 1, role: markers, filename: assets/KR6i0381_001.markers.yaml, hash: 'sha256:6f9793cb5109b5a535d48439dde1072b7fcc0b33be718cead7a632239b9363a3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 最無比經
   type: juan
   level: 1
-hash: sha256:5642cbf0fba86099c49183cc13e337ebf6fd1531adc523a13f9798be8a947bff
+hash: sha256:e79ac5bd007487025bd3a03ee8db8d7cf9b00741096bdcfb613aea2f63dc7668
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
